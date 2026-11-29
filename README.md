@@ -222,3 +222,16 @@ git push -u origin main
   <br>
   <sub>Classic hand-drawn growth curve for Pixel2Motion GitHub stars.</sub>
 </p>
+
+
+## Known Limitations
+
+We're transparent about what pixel2motion currently **does not** support:
+
+- ❌ No built-in multi-tenancy (coming Q2 2026)
+- ❌ Single-region deployment only (multi-region planned)
+- ❌ No official Windows support (WSL works)
+- ❌ GraphQL not yet implemented (REST is first-class)
+- ❌ iOS SDK is community-maintained
+
+None of these are architectural blockers — just prioritization.
